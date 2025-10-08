@@ -1,0 +1,176 @@
+/* *{
+    padding: 0%;
+    margin: 0%;
+} */
+.header {
+    display: flex;
+    gap: 20px;
+    height: 40px;
+    margin-left: 40px;
+}
+
+.header h3 {
+    font-size: 20px;
+    width: 20%;
+    margin-top: 10px;
+}
+
+.header p {
+    margin-left: 80px;
+    font-size: 20px;
+    line-height: 5px;
+}
+
+.select {
+    display: flex;
+    font-size: 30px;
+    line-height: 50px;
+}
+
+.menu {
+    width: 30%;
+
+}
+.menu ul li:hover{
+    font-size: 50px;
+    color: blueviolet;
+    /* animation: forwards; */
+    
+}
+
+.apple {
+    position: relative;
+    display: inline-block;
+
+}
+
+.apple img {
+    display: block;
+    width: 100%;
+
+}
+
+.aa {
+    position: absolute;
+    top: 5%;
+    left: 65%;
+    color: aliceblue;
+    font-size: 49px;
+
+}
+.apple h3:hover{
+    color: rgb(25, 197, 231);
+
+    font-size: 57px;
+}
+.icon{
+    position: absolute;
+    top:15%;
+    left: 5%;
+    color: aliceblue;
+
+}
+.image{
+    display: flex;
+    margin-top: 20px;
+    gap: 10px;
+    height: 400px;
+}
+.doller{
+    display: flex;
+    line-height: 5px;
+   
+}
+.image img{
+    width: 370px;
+    height: 250px;
+
+}
+.icons{
+    display: flex;
+    margin-top: 20px;
+    gap: 50px;
+   
+    /* height: 150px; */
+    
+
+}
+.icon1{
+    width: 210px;
+    height: 220px;
+    background-color: aliceblue;
+    text-align: center;
+}
+.icon2{
+    width: 210px;
+    height: 220px;
+    background-color: aliceblue;
+    text-align: center;
+
+}
+.icon3{
+    width: 210px;
+    height: 220px;
+    background-color: aliceblue;
+    text-align: center;
+
+}
+.icon4{
+    width: 210px;
+    height: 220px;
+    background-color: aliceblue;
+    text-align: center;
+    background-color: red;
+
+}
+.icon5{
+    width: 210px;
+    height: 220px;
+    background-color: aliceblue;
+    text-align: center;
+
+}
+.icon6{
+    width: 210px;
+    height: 220px;
+    background-color: aliceblue;
+    text-align: center;
+   
+
+}
+.Product{
+    display: flex;
+    gap: 60px;
+}
+.image1{
+    width: 326px;
+    height: 308px;
+    background-color:red;
+    
+    
+   
+
+}
+.image2{
+    width: 326px;
+    height: 308px;
+    background-color: red;
+    
+
+    
+   
+}
+.image3{
+    width: 326px;
+    height: 308px;
+    background-color:red;
+    
+   
+}
+.image4{
+    width: 326px;
+    height: 308px;
+    background-color:red;
+    
+   
+}
